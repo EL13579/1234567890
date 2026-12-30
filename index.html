@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>向日葵 Sunflower 介紹</title>
+    <style>
+        body {
+            font-family: "Microsoft JhengHei", sans-serif;
+            background-color: #FFFDF0;
+            color: #4E342E;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            border: 3px solid #FFC107;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        h1 {
+            text-align: center;
+            color: #E65100;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #689F38;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        /* 分頁切換按鈕區 */
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+        .tab-btn {
+            background-color: #FFF8E1;
+            color: #4E342E;
+            border: 2px solid #FFC107;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .tab-btn.active {
+            background-color: #FFC107;
+            color: #3E2723;
+        }
+        /* 分頁內容控制 */
+        .page {
+            display: none;
+        }
+        .page.active {
+            display: block;
+        }
+        .flower-icon {
+            font-size: 75px;
+            text-align: center;
+            margin: 10px 0 20px;
+        }
+        .intro {
+            background-color: #FFF8E1;
+            padding: 15px 20px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+        h2 {
+            color: #33691E;
+            border-bottom: 2px solid #FFD54F;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        ul, ol {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 14px;
+        }
+        strong {
+            color: #E65100;
+        }
+        .use-box {
+            background-color: #F1F8E9;
+            border-left: 5px solid #689F38;
+            padding: 12px 16px;
+            margin-bottom: 12px;
+            border-radius: 0 10px 10px 0;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🌻 向日葵 (Sunflower)</h1>
+    <div class="subtitle">充滿陽光能量的金色花朵</div>
+
+    <!-- 分頁導覽按鈕 -->
+    <div class="nav-tabs">
+        <button class="tab-btn active" onclick="showPage('page1', this)">第一頁：基本與特點</button>
+        <button class="tab-btn" onclick="showPage('page2', this)">第二頁：成長與用途</button>
+    </div>
+
+    <!-- 第一版頁：基本與特點 -->
+    <div id="page1" class="page active">
+        <div class="flower-icon">🌻</div>
+
+        <div class="intro">
+            <strong>基本簡介：</strong>向日葵又稱太陽花，是菊科一年生草本植物，原產於北美洲。牠的花語是「信念、光輝與忠誠」。
+        </div>
+
+        <h2>向日葵的四大特點</h2>
+        <ul>
+            <li>
+                <strong>獨特的向光性：</strong>未開花前，花苞白天會跟著太陽從東轉向西；但完全盛開後，花盤就會固定朝向東方。
+            </li>
+            <li>
+                <strong>數學螺旋排列：</strong>花盤中央的葵花籽呈雙重螺旋排列，數量符合數學的「斐波那契數列」，能容納最多種子。
+            </li>
+            <li>
+                <strong>不是單一朵花：</strong>一朵向日葵其實是由外圈黃色的「舌狀花」與中央上千朵細小的「管狀花」組成的頭狀花序。
+            </li>
+            <li>
+                <strong>環境淨化能力：</strong>根系發達，能夠吸收土壤與水中的重金屬物質，常被用來幫助淨化受污染的土地。
+            </li>
+        </ul>
+    </div>
+
+    <!-- 第二版頁：成長與用途 -->
+    <div id="page2" class="page">
+        <h2>向日葵的成長四階段</h2>
+        <ol>
+            <li><strong>播種發芽（約 1 週）：</strong>將種子埋入陽光充足的泥土中，保持濕潤便會長出兩片子葉。</li>
+            <li><strong>快速抽高（約 1 個月）：</strong>莖部迅速長高並長出茂密葉片，此時幼嫩花苞會每天追隨太陽轉動。</li>
+            <li><strong>金黃盛開（約 2 個月）：</strong>花盤完全展開並固定朝向東方，吸引蜜蜂與蝴蝶前來授粉。</li>
+            <li><strong>結出果實（約 3 個月）：</strong>花瓣逐漸凋謝，中央會結出飽滿的葵花籽，成熟後即可採收。</li>
+        </ol>
+
+        <h2>生活中的實用價值</h2>
+        <div class="use-box">
+            <strong>🥗 美味食品與食油：</strong>葵花籽富含維生素 E，可製成香脆零食，也能壓榨成健康的葵花籽油。
+        </div>
+        <div class="use-box">
+            <strong>💐 園藝與花束觀賞：</strong>花朵大而明亮、花期長，是夏季庭園造景與畢業花束的熱門主角。
+        </div>
+        <div class="use-box">
+            <strong>🐄 農業與飼料：</strong>採收種子後的乾燥花盤與莖葉富含纖維，可加工製成畜牧飼料。
+        </div>
+    </div>
+
+    <footer>
+        向日葵介紹網頁 ｜ 製作人：[請填寫你的姓名]
+    </footer>
+</div>
+
+<script>
+    function showPage(pageId, btn) {
+        document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById(pageId).classList.add('active');
+        btn.classList.add('active');
+    }
+</script>
+
+</body>
+</html>
